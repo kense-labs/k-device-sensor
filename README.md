@@ -1,6 +1,6 @@
 # k-device-sensor
 
-K1133 · 传感器读数模型 · **v0.1.0** · K `>=0.8.5` · [MIT](LICENSE) · [生态目录](https://github.com/kense-labs/kense/tree/main/ecosystem)
+K1133 · 传感器读数模型 · **v0.1.1** · K `>=0.8.5` · [MIT](LICENSE) · [生态目录](https://github.com/kense-labs/kense/tree/main/ecosystem)
 
 传感器读数模型，校验传感器已校准在线、读数落在物理量程内并递增采样序号。
 
@@ -11,7 +11,7 @@ K1133 · 传感器读数模型 · **v0.1.0** · K `>=0.8.5` · [MIT](LICENSE) ·
 在消费项目运行以下命令安装并锁定兼容版本，随后在源码中 `import device_sensor;`：
 
 ```sh
-k add kense-labs/k-device-sensor --version "^0.1.0"
+k add kense-labs/k-device-sensor --version "^0.1.1"
 k lock
 k audit
 ```
