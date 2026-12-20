@@ -1,7 +1,7 @@
 namespace device_sensor;
 
 import std;
-import .internal.core;
+import .internal.device_sensor_core;
 
 struct Sensor {
     attached:   bool = true,
@@ -28,7 +28,7 @@ fn sample_sensor(s: Sensor&, raw_val: i64) -> Reading {
     if !s.attached || !s.calibrated {
         return Reading { ok: false, rc: 1, .. };
     }
-    if !core::in_range(raw_val, s.min_val, s.max_val) {
+    if !device_sensor_core::in_range(raw_val, s.min_val, s.max_val) {
         return Reading { ok: false, rc: 2, .. };
     }
     s.seq += 1;

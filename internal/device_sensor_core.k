@@ -1,4 +1,4 @@
-namespace core;
+namespace device_sensor_core;
 
 import std;
 
