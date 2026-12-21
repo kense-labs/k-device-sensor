@@ -18,13 +18,13 @@ struct Reading {
     seq:   i64  = 0,
 }
 
-fn sensor_diagnostic(rc: i64) -> const u8[:] {
+inline fn sensor_diagnostic(rc: i64) -> const u8[:] {
     if rc == 0 { return "ok"; }
     if rc == 1 { return "sensor detached or uncalibrated"; }
     return "sensor reading outside physical measurement range";
 }
 
-fn sample_sensor(s: Sensor&, raw_val: i64) -> Reading {
+inline fn sample_sensor(s: Sensor&, raw_val: i64) -> Reading {
     if !s.attached || !s.calibrated {
         return Reading { ok: false, rc: 1, .. };
     }
